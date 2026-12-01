@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kevin Aprianto | Network &amp; Infrastructure Engineer</title>
+  <meta name="description"
+    content="Portfolio of Kevin Aprianto — Network & Infrastructure Engineer certified in CCNA, MTCNA, MTCRE, and JNCIA-Junos. 4+ years across NOC operations, field engineering, and enterprise project delivery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- Top Bar -->
+  <header class="top-bar" id="top">
+    <div class="container top-bar-inner">
+      <a href="#home" class="brand-mark" aria-label="Kevin Aprianto Home">
+        <span class="brand-badge" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5 14.5L10 5.5L15 14.5" stroke="#f4f4f4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M6.8 11.8H13.2" stroke="#f4f4f4" stroke-width="1.6" stroke-linecap="round"/>
+            <circle cx="10" cy="5.5" r="2.1" fill="#d6ff3f"/>
+            <circle cx="5" cy="14.5" r="1.8" fill="#f4f4f4"/>
+            <circle cx="15" cy="14.5" r="1.8" fill="#f4f4f4"/>
+          </svg>
+        </span>
+        <span class="brand-name">Kevin Aprianto</span>
+      </a>
+      <div class="top-bar-actions">
+        <a href="https://www.linkedin.com/in/kevin-aprianto-621497237" target="_blank" rel="noopener noreferrer"
+          class="btn-ghost-sm">
+          LinkedIn
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7" />
+            <path d="M7 7h10v10" />
+          </svg>
+        </a>
+        <a href="#contact" class="btn-pill-dark">
+          <span>Get in touch</span>
+          <span class="btn-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-canvas">
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <!-- Left Copy -->
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-indicator" aria-hidden="true">
+              <span class="status-ring"></span>
+              <span class="status-dot"></span>
+            </span>
+            <span>Technical Project Engineer · Jakarta, ID</span>
+          </div>
+
+          <h1 class="hero-headline">
+            <span class="hero-hello">Hello, I am</span>
+            <span class="hero-name">Kevin Aprianto, a</span>
+            <span class="hero-role-row">
+              <span class="role-highlight" id="roleHighlight">
+                <span id="typedRoleText">Network Engineer</span><span class="typing-caret" id="typingCaret"
+                  aria-hidden="true"></span>
+                <span class="collab-cursor cursor-coral" id="typingCursor" aria-hidden="true">
+                  <svg class="cursor-pointer" width="16" height="16" viewBox="0 0 18 18" fill="none">
+                    <path d="M2 2L7.5 16L9.8 10.2L15.6 8L2 2Z" fill="#ff3b5c" stroke="#0a0a0a" stroke-width="1.2" />
+                  </svg>
+                  <span class="cursor-tag">NOC · Ops</span>
+                </span>
+              </span>
+            </span>
+          </h1>
+
+          <p class="hero-intro">
+            Network &amp; telecommunications engineer with 4+ years of hands-on experience across NOC operations, field
+            engineering, onsite support, and end-to-end infrastructure delivery—from tender design to live handover.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn-pill-dark btn-lg">
+              <span>View my projects</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#contact" class="btn-pill-outline btn-lg">
+              <span>Say hello</span>
+            </a>
+          </div>
+
+          <div class="trust-block">
+            <p class="eyebrow">Certified &amp; field-tested across</p>
+            <div class="vendor-row">
+              <span class="vendor-chip">Cisco CCNA</span>
+              <span class="vendor-chip">Juniper JNCIA</span>
+              <span class="vendor-chip">MikroTik MTCNA / MTCRE</span>
+              <span class="vendor-chip">Aruba &amp; FortiGate</span>
+              <span class="vendor-chip">Ubiquiti UniFi</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Signature Snapline Resizable Frame -->
+        <div class="hero-frame-col">
+          <div class="resizable-stage">
+            <div class="resizable-frame" id="heroFrame" style="width: 100%; max-width: 440px;">
+              <!-- Collaborator cursor -->
+              <div class="collab-cursor cursor-lime" aria-hidden="true">
+                <svg class="cursor-pointer" width="16" height="16" viewBox="0 0 18 18" fill="none">
+                  <path d="M2 2L7.5 16L9.8 10.2L15.6 8L2 2Z" fill="#d6ff3f" stroke="#0a0a0a" stroke-width="1.2" />
+                </svg>
+                <span class="cursor-tag cursor-tag-dark">Field · Team</span>
+              </div>
+
+              <!-- Selection Handles -->
+              <button type="button" class="resize-handle handle-nw" data-handle="nw"
+                aria-label="Resize frame top-left"></button>
+              <button type="button" class="resize-handle handle-ne" data-handle="ne"
+                aria-label="Resize frame top-right"></button>
+              <button type="button" class="resize-handle handle-sw" data-handle="sw"
+                aria-label="Resize frame bottom-left"></button>
+              <button type="button" class="resize-handle handle-se" data-handle="se"
+                aria-label="Resize frame bottom-right"></button>
+
+              <!-- Dimension Badge -->
+              <div class="frame-dimensions" id="frameDimensions">440 × 500</div>
+
+              <!-- Card Content inside Figma Frame -->
+              <div class="engineer-canvas-card">
+                <div class="canvas-card-top">
+                  <div class="avatar-monogram">KA</div>
+                  <div class="canvas-card-meta">
+                    <span class="badge-live">ONLINE · 99.9% SLA</span>
+                    <span class="mono-muted">ID: 25120300004</span>
+                  </div>
+                </div>
+
+                <!-- Kevin Aprianto Studio Portrait -->
+                <div class="hero-portrait-wrap">
+                  <img src="./kevin-portrait.jpg" alt="Kevin Aprianto, Network & Infrastructure Engineer"
+                    class="hero-portrait-img" />
+                  <div class="portrait-caption-bar">
+                    <span class="portrait-role-chip">PT Centrin Online Prima</span>
+                    <span class="portrait-loc-chip">Jakarta, ID</span>
+                  </div>
+                </div>
+
+                <!-- Key Metrics Strip -->
+                <div class="canvas-metrics">
+                  <div class="metric-item">
+                    <span class="metric-val">4+ Yrs</span>
+                    <span class="metric-lbl">Field &amp; NOC</span>
+                  </div>
+                  <div class="metric-item">
+                    <span class="metric-val">4 Certs</span>
+                    <span class="metric-lbl">Cisco · Juniper · MikroTik</span>
+                  </div>
+                  <div class="metric-item">
+                    <span class="metric-val">3.93</span>
+                    <span class="metric-lbl">CS GPA</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="frame-hint">Drag a corner handle to resize me</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED PROJECTS SECTION -->
+    <section id="work" class="section-block">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Infrastructure Portfolio</p>
+            <h2 class="section-title">Selected works</h2>
+          </div>
+          <div class="filter-pills" role="tablist" aria-label="Filter projects">
+            <button type="button" class="filter-btn active" data-filter="all">All projects (6)</button>
+            <button type="button" class="filter-btn" data-filter="enterprise">PT Centrin (4)</button>
+            <button type="button" class="filter-btn" data-filter="personal">Personal (2)</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Rendered dynamically from app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & EXPERIENCE SECTION -->
+    <section id="about" class="section-block">
+      <div class="container">
+        <div class="about-panel reveal">
+          <div class="about-grid">
+            <!-- Left Sticky Profile Card -->
+            <div class="about-card-col">
+              <div class="about-profile-card">
+                <div class="about-profile-head">
+                  <img src="./kevin-portrait.jpg" alt="Kevin Aprianto" class="about-avatar-img" />
+                  <div>
+                    <div class="profile-card-badge">PT Centrin Online Prima</div>
+                    <h3 class="profile-card-name">Kevin Aprianto</h3>
+                    <p class="profile-card-role">Technical Project Engineer</p>
+                  </div>
+                </div>
+                <p class="profile-card-summary">
+                  Certified in CCNA, MTCNA, MTCRE, and JNCIA-Junos. Experienced in backbone, metro, fiber-optic,
+                  radio-link, and data center infrastructure, alongside managed internet, IPTV, and VoIP services.
+                </p>
+
+                <div class="education-mini-list">
+                  <div class="edu-mini-item">
+                    <span class="edu-period">2025 – Present</span>
+                    <strong>Bachelor of Computer Science</strong>
+                    <span>Universitas Cakrawala · DKI Jakarta · GPA 3.93</span>
+                  </div>
+                  <div class="edu-mini-item">
+                    <span class="edu-period">2019 – 2022</span>
+                    <strong>Vocational Diploma in Computer &amp; Network Eng.</strong>
+                    <span>SMK Rosma · Karawang · Final Score 83</span>
+                  </div>
+                </div>
+
+                <a href="#credentials" class="btn-pill-light">
+                  <span>View certifications &amp; skills</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Editorial Statement + Experience Timeline -->
+            <div class="about-content-col">
+              <p class="editorial-statement">
+                From tender blueprint to final handover, I engineer network infrastructure that stays resilient,
+                well-documented, and effortless to operate.
+              </p>
+
+              <div class="timeline-header">
+                <span class="eyebrow">Work Experience</span>
+                <span class="mono-muted">4 Roles · 2022 – Present</span>
+              </div>
+
+              <div class="experience-list" id="experienceList">
+                <!-- Rendered dynamically from app.js -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES / SERVICES SECTION -->
+    <section id="services" class="section-block">
+      <div class="container">
+        <div class="section-head-stack reveal">
+          <h2 class="section-title-lg">What I can help you with</h2>
+          <p class="section-sub">
+            From early site surveys and tender topologies to live switch, firewall, and wireless cutovers—covering every
+            layer of enterprise connectivity.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-visual service-visual-dark">
+              <img src="./assets/service-design.jpg" alt="Enterprise Network Design isometric architecture"
+                class="service-visual-img" loading="lazy" />
+              <div class="service-visual-overlay">
+                <span class="service-index">01</span>
+                <div class="service-chip-row">
+                  <span>Architecture</span>
+                  <span>Tender</span>
+                </div>
+              </div>
+            </div>
+            <div class="service-body">
+              <h3>Enterprise Network Design</h3>
+              <p>Multi-site campus topologies, IP subnetting, IPv6 addressing, VLAN segmentation, and
+                implementation-ready architecture plans.</p>
+              <span class="service-meta">Scope: Tender to Handover</span>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-visual service-visual-lime">
+              <img src="./assets/service-routing.jpg" alt="Enterprise network switch and fiber patch connectors"
+                class="service-visual-img" loading="lazy" />
+              <div class="service-visual-overlay">
+                <span class="service-index">02</span>
+                <div class="service-chip-row">
+                  <span>BGP · OSPF</span>
+                  <span>FortiGate</span>
+                </div>
+              </div>
+            </div>
+            <div class="service-body">
+              <h3>Routing, Switching &amp; Firewalls</h3>
+              <p>Core routing (BGP, OSPF, EIGRP, IS-IS), VPN tunneling, and configuration across MikroTik, Cisco,
+                Juniper, FortiGate, and Aruba CX.</p>
+              <span class="service-meta">Stack: Multi-Vendor Core</span>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-visual service-visual-slate">
+              <img src="./assets/service-wireless.jpg" alt="Wi-Fi 7 access point and optical fiber cable"
+                class="service-visual-img" loading="lazy" />
+              <div class="service-visual-overlay">
+                <span class="service-index">03</span>
+                <div class="service-chip-row">
+                  <span>FTTH · OLT</span>
+                  <span>Wi-Fi 7</span>
+                </div>
+              </div>
+            </div>
+            <div class="service-body">
+              <h3>Wireless, FTTH &amp; Triple-Play</h3>
+              <p>High-density Wi-Fi (Aruba Instant On, UniFi U7 Pro Max), PTMP radio links, OLT provisioning, IPTV
+                systems, and VoIP/PBX servers.</p>
+              <span class="service-meta">Sectors: Hospital · Hotel · Residential</span>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-visual service-visual-coral">
+              <img src="./assets/service-noc.jpg" alt="NOC monitoring telemetry and network automation"
+                class="service-visual-img" loading="lazy" />
+              <div class="service-visual-overlay">
+                <span class="service-index">04</span>
+                <div class="service-chip-row">
+                  <span>Zabbix · Nagios</span>
+                  <span>Python</span>
+                </div>
+              </div>
+            </div>
+            <div class="service-body">
+              <h3>NOC Monitoring &amp; Automation</h3>
+              <p>Proactive telemetry with Zabbix, Nagios, MRTG, and Telegram alerts, alongside Linux server
+                administration and Python/Flask automation.</p>
+              <span class="service-meta">Ops: 24/7 Continuity &amp; SLA</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS SECTION -->
+    <section id="process" class="section-block">
+      <div class="container">
+        <div class="section-head-stack reveal">
+          <h2 class="section-title-lg">How I shape every infrastructure project</h2>
+          <p class="section-sub">
+            A structured engineering workflow from initial tender specifications to preventive maintenance—wired up like
+            a live topology.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step reveal">
+            <span class="process-code">01 / SURVEY &amp; PLAN</span>
+            <h3>Architect before deployment</h3>
+            <p>Collaborate with IT managers, drafters, and stakeholders to map coverage, IP schemes, and technical
+              specifications.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="process-code">02 / STAGE &amp; CONFIG</span>
+            <h3>Build clean, segmented configs</h3>
+            <p>Pre-stage routers, Aruba/Cisco switches, FortiGate firewalls, and VLAN policies so site cutovers run
+              predictably.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="process-code">03 / DEPLOY &amp; SUPERVISE</span>
+            <h3>Coordinate field teams &amp; vendors</h3>
+            <p>Direct technicians and corporate IT partners onsite to verify cabling, AP placement, CCTV, IPTV, and VoIP
+              activation.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="process-code">04 / MONITOR &amp; HANDOVER</span>
+            <h3>Ensure lasting service continuity</h3>
+            <p>Deliver verified documentation, configure Zabbix/Nagios/MRTG monitoring, and execute scheduled preventive
+              maintenance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREDENTIALS, SKILLS & TRAINING SECTION -->
+    <section id="credentials" class="section-block">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Verified Credentials &amp; Technical Matrix</p>
+            <h2 class="section-title">Certifications, skills &amp; training</h2>
+          </div>
+        </div>
+
+        <!-- 4 Official Certifications -->
+        <div class="certs-grid reveal" id="certsGrid">
+          <!-- Rendered by app.js -->
+        </div>
+
+        <!-- Skills & Courses Split -->
+        <div class="skills-courses-grid">
+          <div class="surface-box reveal">
+            <div class="box-head">
+              <h3>Technical &amp; Soft Skills</h3>
+              <span class="mono-muted">6 Domains</span>
+            </div>
+            <div class="skills-list" id="skillsList">
+              <!-- Rendered by app.js -->
+            </div>
+          </div>
+
+          <div class="surface-box reveal">
+            <div class="box-head">
+              <h3>Training &amp; Courses</h3>
+              <span class="mono-muted">Aguna Course · 6 Programs</span>
+            </div>
+            <div class="courses-list" id="coursesList">
+              <!-- Rendered by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- DARK ROUNDED FOOTER PANEL (Snapline Signature) -->
+  <footer id="contact" class="footer-wrap">
+    <div class="container">
+      <div class="footer-panel">
+        <div class="footer-top-grid">
+          <div class="footer-lead">
+            <h2 class="footer-title">Let's build reliable networks.</h2>
+            <p class="footer-sub">
+              Need an engineer for enterprise network deployment, routing &amp; switching, wireless infrastructure, or
+              managed services? Reach out and let's discuss your project.
+            </p>
+            <div class="footer-cta-row">
+              <a href="mailto:kevinaprianto179@gmail.com" class="btn-pill-lime">
+                <span>Start a conversation</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <button type="button" class="btn-copy-pill" data-copy="kevinaprianto179@gmail.com">
+                <span>kevinaprianto179@gmail.com</span>
+                <span class="copy-badge">Copy</span>
+              </button>
+              <button type="button" class="btn-copy-pill" data-copy="+62 888-0961-4945">
+                <span>+62 888-0961-4945</span>
+                <span class="copy-badge">Copy</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="footer-columns">
+            <div class="footer-col">
+              <h4>Sections</h4>
+              <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#work">Selected works</a></li>
+                <li><a href="#about">Experience &amp; About</a></li>
+                <li><a href="#services">Capabilities</a></li>
+                <li><a href="#credentials">Certifications &amp; Skills</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>Connect</h4>
+              <ul>
+                <li><a href="https://www.linkedin.com/in/kevin-aprianto-621497237" target="_blank"
+                    rel="noopener noreferrer">LinkedIn ↗</a></li>
+                <li><a href="mailto:kevinaprianto179@gmail.com">Email ↗</a></li>
+                <li><a href="tel:+6288809614945">WhatsApp / Phone ↗</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-meta-bar">
+          <span>© 2026 Kevin Aprianto · South Jakarta, Indonesia</span>
+          <span id="jakartaClock" class="mono-time">--:-- in Jakarta</span>
+          <a href="#top" class="back-to-top">Back to top ↑</a>
+        </div>
+
+        <div class="footer-wordmark" aria-hidden="true">K e v i n &nbsp; A p r i a n t o</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING FIGMA TOOLBAR / DOCK (Snapline Signature) -->
+  <nav class="floating-dock" aria-label="Canvas quick navigation">
+    <a href="#home" class="dock-item active" data-section="home">
+      <span class="dock-label">Home</span>
+      <kbd class="dock-key">H</kbd>
+    </a>
+    <a href="#work" class="dock-item" data-section="work">
+      <span class="dock-label">Work</span>
+      <kbd class="dock-key">W</kbd>
+    </a>
+    <a href="#about" class="dock-item" data-section="about">
+      <span class="dock-label">About</span>
+      <kbd class="dock-key">A</kbd>
+    </a>
+    <a href="#credentials" class="dock-item" data-section="credentials">
+      <span class="dock-label">Stack</span>
+      <kbd class="dock-key">S</kbd>
+    </a>
+    <a href="#contact" class="dock-item" data-section="contact">
+      <span class="dock-label">Contact</span>
+      <kbd class="dock-key">C</kbd>
+    </a>
+    <span class="dock-divider" aria-hidden="true"></span>
+    <button type="button" class="dock-zoom" id="dockZoomBtn" title="Reset Hero frame size & scroll to top">100%</button>
+  </nav>
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div class="modal-backdrop" id="projectModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <div>
+          <span class="modal-meta" id="modalMeta"></span>
+          <h3 class="modal-title" id="modalTitle"></h3>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close project details">✕</button>
+      </div>
+      <div class="modal-cover" id="modalCover"></div>
+      <div class="modal-body">
+        <p class="modal-summary" id="modalSummary"></p>
+        <div class="modal-specs" id="modalSpecs"></div>
+        <h4 class="modal-subhead">Key Deliverables &amp; Execution</h4>
+        <ul class="modal-bullets" id="modalBullets"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+
+</html>
